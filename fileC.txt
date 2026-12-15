@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 this is file c
 its very important 
+=======
+the new fileC is created.
+>>>>>>> featureA
